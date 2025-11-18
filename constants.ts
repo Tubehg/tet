@@ -1,0 +1,35 @@
+import { User, TaskTemplate } from './types';
+
+export const USERS: User[] = [
+    { stt: 1, ten_nhan_vien: 'Trương Việt Anh', chuc_vu: 'Giám đốc', bo_phan: 'Ban lãnh đạo', so_dien_thoai: null, email: 'vietanhbs@gmail.com', tai_khoan: 'user1', password: 'password123', phan_quyen: 'user' },
+    { stt: 5, ten_nhan_vien: 'Nông Thị Miền', chuc_vu: 'Trưởng Phòng', bo_phan: 'Phòng TC-HCQT', so_dien_thoai: null, email: 'nongmienpkdm@gmail.com', tai_khoan: 'user5', password: 'password123', phan_quyen: 'user' },
+    { stt: 9, ten_nhan_vien: 'Nguyễn Văn Sơn', chuc_vu: 'Tổ trưởng', bo_phan: 'Phòng TC-HCQT', so_dien_thoai: null, email: 'Sonhg12345@gmail.com', tai_khoan: 'user9', password: 'password123', phan_quyen: 'user' },
+    { stt: 10, ten_nhan_vien: 'Nguyễn Thái Giang', chuc_vu: 'Nhân viên KT', bo_phan: 'Phòng TC-HCQT', so_dien_thoai: null, email: 'giang.ximanghagiang@gmail.com', tai_khoan: 'user10', password: 'password123', phan_quyen: 'user' },
+    { stt: 11, ten_nhan_vien: 'Trần Văn Mạnh', chuc_vu: 'Nhân viên KT', bo_phan: 'Phòng TC-HCQT', so_dien_thoai: null, email: 'tranmanh8868@gmail.com', tai_khoan: 'user11', password: 'password123', phan_quyen: 'user' },
+    { stt: 12, ten_nhan_vien: 'Lương Duy Khánh', chuc_vu: 'Nhân viên KT', bo_phan: 'Phòng TC-HCQT', so_dien_thoai: null, email: 'khanhluongduy76@gmail.com', tai_khoan: 'user12', password: 'password123', phan_quyen: 'user' },
+    { stt: 13, ten_nhan_vien: 'Nguyễn Văn Vương', chuc_vu: 'Nhân viên KT', bo_phan: 'Phòng TC-HCQT', so_dien_thoai: null, email: 'vn652366@gmail.com', tai_khoan: 'user13', password: 'password123', phan_quyen: 'user' },
+    { stt: 14, ten_nhan_vien: 'Lê Văn Hùng', chuc_vu: 'Nhân viên KT', bo_phan: 'Phòng TC-HCQT', so_dien_thoai: null, email: 'lehungxmhg@gmail.com', tai_khoan: 'user14', password: 'password123', phan_quyen: 'user' },
+    { stt: 27, ten_nhan_vien: 'Lê Hữu Tú', chuc_vu: 'Trưởng khoa', bo_phan: 'tet', so_dien_thoai: null, email: 'ktvxntu@gmail.com', tai_khoan: 'user27', password: 'admin', phan_quyen: 'admin' },
+];
+
+export const INITIAL_TASK_TEMPLATES: TaskTemplate[] = [
+  { id: 1, name: 'Pha clo Bể ngầm', group: 'Hàng ngày', frequency: '1 lần/ ngày', inspectionDetails: 'Tỷ lệ pha: 180gam/20 lít nước\nLượng tồn:\nLượng sử dụng:\nTình trạng hoạt động:\nSự cố:', formLink: 'Clo bể ngầm' },
+  { id: 2, name: 'Pha clo bể mái', group: 'Hàng ngày', frequency: '1 lần/ngày', inspectionDetails: 'Tỷ lệ pha: 160gam/20 lít nước\nThứ 7 hàng tuần vệ sinh hệ thống:\nKiểm tra tình trạng hoạt động:\nSự cố:', formLink: 'Clo bể mái' },
+  { id: 3, name: 'Pha bơm định lượng máy châm clo', group: 'Hàng ngày', frequency: '1 lần/ngày', inspectionDetails: 'Tỷ lệ pha: 80gam/300 lít nước\nLượng tồn:\nLượng sử dụng:\nKiểm tra tình trạng hoạt động:\nSự cố:', formLink: 'Định lượng máy châm Clo' },
+  { id: 4, name: 'Bổ sung muối hệ thống nước RO (25kg)', group: 'Hàng ngày', frequency: '5 ngày/ lần', inspectionDetails: 'Thời gian bắt đầu bổ sung 25kg muối:\nTỷ lệ bổ sung muối (kg): 25kg/1 lần trong 05 ngày hoặc đến khi hết\nThời gian hết khi bổ sung 25kg muối:\nKiểm tra tình trạng hoạt động:\nSự cố:', formLink: 'Bổ sung muối HT RO' },
+  { id: 5, name: 'Kiểm tra nước bể mái', group: 'Hàng ngày', frequency: '1 lần/ngày', inspectionDetails: 'Số công tơ trước:\nSố công tơ sau:\nTổng số khối:\nKiểm tra tình trạng hoạt động:\nSự cố:', formLink: 'Nước bể mái' },
+  { id: 6, name: 'Kiểm tra máy nước nóng', group: 'Hàng ngày', frequency: '1 lần/ngày', inspectionDetails: 'Kiểm tra hệ thống 3 máy đun nước nóng:\nKiểm tra tình trạng hoạt động:', formLink: 'Nước nóng' },
+  { id: 7, name: 'Kiểm Tra Oxy, CO2', group: 'Hàng ngày', frequency: '1 lần/ngày', inspectionDetails: 'Kiểm tra Đồng hồ áp suất Oxy bên dự phòng:\nKiểm tra Đồng hồ áp suất Oxy bên thường sử dụng:\nTổng số bình Oxy To tồn:\nTổng số bình Oxy Bé tồn:\nTổng số bình CO2 tồn:\nKiểm tra tình trạng hoạt động:', formLink: 'Oxy, CO2' },
+  { id: 8, name: 'Kiểm tra xả nước bình khí âm, khí dương', group: 'Hàng ngày', frequency: '1 lần/ngày', inspectionDetails: 'Xả nước bình khí âm:\nXả nước bình khí dương:\nKiểm tra tình trạng hoạt động:\nSự cố:', formLink: 'Khí âm, dương' },
+  { id: 9, name: 'Kiểm tra hệ thống xử lý nước thải', group: 'Hàng ngày', frequency: '1 lần/ngày', inspectionDetails: 'Tình trạng hở của Hệ thống:\nBơm Bể gom 1 và 2:\nBơm bể điều hoà 1 và 2:\nBơm bể sục khí 1 và 2:\nBơm bể khuấy chìm 1 và 2:\nBơm bể bùn 1 và 2:\nBơm bể xả thải 1 và 2:\nBơm định lượng:\nKiểm tra tình trạng hoạt động:\nSự cố:', formLink: 'HT nước thải' },
+  { id: 10, name: 'Đốt Rác Thải Y tế', group: 'Hàng ngày', frequency: '1 đến -2 mẻ /ngày', inspectionDetails: 'Số Kg mỗi mẻ, thời gian đốt: 30kg\nNhiệt độ lò đốt rác:\nThời điểm kết thúc:\nLượng chất thải đốt (kg):\nNhận xét về quá trình đốt và kết quả đốt:\nKiểm tra tình trạng hoạt động:\nSự cố:', formLink: 'Đốt rác Y tế' },
+  { id: 11, name: 'Bảo dưỡng máy châm clo bể ngầm', group: 'Hàng tuần', frequency: 'Thứ 7 hàng tuần', inspectionDetails: 'Vệ sinh, bảo dưỡng:', formLink: 'BD châm clo bể ngầm' },
+  { id: 12, name: 'Bảo dưỡng hệ thống điều khiển tự động', group: 'Hàng tháng', frequency: 'Ngày 04 hằng tháng', inspectionDetails: 'Kiểm tra toàn bộ hệ thống:\nĐiều chỉnh lại giờ nếu sai:', formLink: 'BD điều khiển tự động' },
+  { id: 13, name: 'Bảo dưỡng máy bơm nước', group: 'Hàng tháng', frequency: 'Ngày 05 hằng tháng', inspectionDetails: 'Kiểm tra máy bơm:', formLink: 'BD máy bơm nước' },
+  { id: 14, name: 'Bảo dưỡng lò đốt rác', group: 'Hàng tháng', frequency: 'Ngày 15 - 16 hằng tháng', inspectionDetails: 'Tháo, vệ sinh, bảo dưỡng Pec phun:\nBổ sung dầu Diezen:\nKiểm tra bơm nước làm mát:', formLink: 'BD lò đốt rác' },
+  { id: 15, name: 'Bảo dưỡng phao bơm tầng 10 và hệ thống nước', group: 'Hàng tháng', frequency: 'Ngày 21 hằng tháng', inspectionDetails: 'Kiểm tra, bảo dưỡng phao bơm:', formLink: 'BD Phao & HT nước T10' },
+  { id: 16, name: 'Sục bể lọc hệ thống xử lý nước thải', group: 'Hàng tháng', frequency: 'Ngày 26, 27, 28 hằng tháng', inspectionDetails: 'Vận hành chạy sục:', formLink: 'BD Ht xử lý nước thải' },
+  { id: 17, name: 'Bảo dưỡng máy nước nóng', group: 'Hàng tháng', frequency: 'Ngày 26, 27, 28 hằng tháng', inspectionDetails: 'Kiểm tra, bảo dưỡng:', formLink: 'BD máy nước nóng' },
+  { id: 18, name: 'Bảo dưỡng máy phát điện', group: 'Hàng tháng', frequency: 'Ngày 26, 27, 28 hằng tháng', inspectionDetails: 'Kiểm tra tình trạng máy phát điện:\nKiểm tra dầu động cơ máy:\nKiểm tra dầu Diezen:\nKiểm tra nước ắc quy (thiếu thì bổ sung):\nChạy bảo dưỡng:', formLink: 'BD Máy phát điện' },
+  { id: 19, name: 'Bảo dưỡng máy nổ, máy bơm cứu hoả', group: 'Hàng tháng', frequency: 'Ngày 26, 27, 28 hằng tháng', inspectionDetails: 'Kiểm tra tình trạng máy:\nKiểm tra dầu động cơ máy:\nKiểm tra dầu Diezen:\nKiểm tra ắc quy:\nChạy bảo dưỡng:', formLink: 'm' }
+];

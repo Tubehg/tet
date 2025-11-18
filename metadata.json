@@ -1,0 +1,5 @@
+{
+  "name": "TaskFlow Monthly Manager",
+  "description": "An application for managers of the TC-HCQT department to assign and track monthly recurring tasks for their employees, who can view their assignments and submit completion reports with AI assistance.",
+  "requestFramePermissions": []
+}
